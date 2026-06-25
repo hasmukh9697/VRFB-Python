@@ -118,11 +118,7 @@ The first plot compares the full-cycle concentration dynamics of the discrete VR
 * Solid lines represent modeled concentrations `X`
 * Dashed lines represent UKF-estimated concentrations `X_ukf`
 
-Add your uploaded plot here:
 
-```markdown
-![Concentration Dynamics](images/concentration_dynamics.png)
-```
 
 ### 2. Relative Error
 
@@ -134,13 +130,6 @@ The relative error is calculated as:
 relative_error = abs((X - X_ukf) / X) * 100
 ```
 
-Add your uploaded plot here:
-
-```markdown
-![Relative Error](images/relative_error.png)
-```
-
----
 
 ## Data Availability
 
